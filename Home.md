@@ -4,7 +4,7 @@ In different section we describe all tool and pattern implemented in **Shiva** l
 
 # Shiva.Core :
 
- - [Service Container](https://github.com/Nidkfr/Shiva/wiki/Pages/ServiceContainer)
+ - [Service Container](https://github.com/Nidkfr/Shiva/wiki/ServiceContainer)
  - Identity
  - Toolings:
    - String Tools 
